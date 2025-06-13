@@ -1,5 +1,5 @@
-![Logo](https://github.com/OwainWilliams/Umbracidian/blob/main/assets/UmbracidianLogo.png?v=1)
-# Umbracidian - a plugin for Obsidian
+![Logo](https://github.com/OwainWilliams/Umbracidian/blob/main/assets/umbPublisherLogo.png?v=2)
+# umbPubsliher - a plugin for Obsidian
 
 This plugin allows you to push your [Obsidian](https://obsidian.md/) notes to [Umbraco 15+](https://umbraco.com) as a blog post. 
 
