@@ -11,4 +11,4 @@ If you get an error when running the powershell script in Terminal, you may need
 
 Use the menu on the right hand side for info about setting up and release details. 
 
-[Setup and Usage](https://github.com/OwainWilliams/Umbracidian/wiki/02.-Setup-and-Usage)
+[Setup and Usage](https://github.com/OwainWilliams/umbPublisher/wiki/02.-Setup-and-Usage)
