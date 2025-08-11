@@ -5,4 +5,4 @@ This plugin allows you to push your [Obsidian](https://obsidian.md/) notes to [U
 
 This plugin can be installed via the Community Plugins search within Obsidian. Just search "umbPublisher" or "Umbraco" and you should be able to find it.
 
-Instructions on how to setup the pluging once you have installed it are available within this wiki
+Instructions on [how to setup](https://github.com/OwainWilliams/umbPublisher/wiki/02.-Setup-and-Usage) the plugin once you have installed it are available within this wiki
